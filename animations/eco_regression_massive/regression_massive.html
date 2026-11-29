@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Régression sur données massives</title>
+<link href="regression_massive_assets/reveal.css" rel="stylesheet"/>
+<link href="regression_massive_assets/black.css" rel="stylesheet"/>
+<!-- Theme used for syntax highlighting of code -->
+<!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+<link href="regression_massive_assets/zenburn.css" rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="index.css"> -->
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s00_aa67634c5c0c2aa0.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_6444001c475908e7.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_ee2e92e285583fe8.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_b4c1347b0f272da1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_d6fa8b0db299e573.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_15fc9c8ae54029d2.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_e0bee7e0dc69202d.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_dc469f17c1152a44.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s01_b33abe2e9e18d3aa.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s02_25bd24bcf047320b.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s02_5215bd6386e23329.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s02_da1ea98a8751835c.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s02_3c366a18aec626c4.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s02_033e4c796a2cfca4.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s02_a32b2b3e3f363e5d.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s03_406ec939cdd53ceb.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s03_7b1a7b070f40fdb7.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s03_713474c16c2fad1b.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_c1a3d5bc43a9fdbf.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_9ca9823b34d26551.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_3758542188cd4272.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_054aea127a9be024.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_8eb8247ddbbee79a.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_b6b822c91538a6c9.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_0c1250f01176a6c1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_3f0286948c1b96d7.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s04_fc1aed3263a97cdd.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s05_7adaafcf18576bfc.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s05_73587afcdeebd645.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s05_a3c27c20f59ddda2.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s06_d07c8b0ce0fe7320.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s06_e3966b0e56515598.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s06_211980823482f64a.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_2efaff866a081989.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_57084a64c62db227.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_db813b26d5438e74.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_a607dd4a18fb431c.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_f39b661a1e06a5c8.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_b64b02d1d5a92bff.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_7fe969c4e96e4891.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s07_df37e9e7d7346c1f.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_abd63b53e47a0608.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_4067e10c7de92779.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_8a9a9a11a30dce1c.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_69969115957ff6a6.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_87daa562a4bf9fde.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_80d0f226484d0d41.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s08_2d61a45a2fadc50b.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_936d9227edb03cd1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_79043dc08b6d5fed.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_36bfbda8f7013886.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_33e2a815444e4155.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_1328fbf732646125.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_79c9fcb9b28075de.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s09_f733262eaa0a7fcc.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s10_9b22a2a2649d2373.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s10_aab3b218dbe8fd4b.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s10_3c4a0a96c904ca77.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s10_7726141ab0cb03fe.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s10_86268b9357214775.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s10_0b6af8b61e3aa214.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_f3458f2230d7d585.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_4220fc5b21788df1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_63c43fe79e17679a.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_d18ff9f9bf65e70e.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_b45951e11f4810dc.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_704727fc70c32928.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_9a4725f1075ff248.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_f3d0bb18884656b3.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s11_396100b5dbb8d23d.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s12_c557231253f401fd.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s12_1e3034f0697f9ff2.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s12_f3a6335b1af88c37.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s12_b4ef2064c8075310.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s12_858743b352466f7b.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s12_e1c5f20e1e5b0b8a.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s13_32c5da456c2d9494.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s13_ba0899bfcb93f0c5.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s14_e4eb202d4da7e104.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s14_9314a127040ddd45.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s14_196f3e11764c827e.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s14_0b662b8dca3667c8.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_2609ae485e249f70.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_95ea1b6b95877dc9.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_839893b11ab2def9.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_eb345abd7038e3ef.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_af7e3c7967badc80.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_1838c88a9a4bc640.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s15_0bf140d65d47854f.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s16_6d6bd873933dccf1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s16_575b2e2400f0983e.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s16_3abe02b6ae954b27.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s16_3e07a99507f5abf4.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s16_328299eb3ffb6d07.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s17_3fa8510b9ba8e44f.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s17_22dcfbe556f3d41c.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s17_04fc52cfc9fc8fd1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_fb0a2eb8d7fb7a06.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_3d3d4c9c540daacd.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_af6e4916a2d60ba9.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_030f16a01d3e0daf.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_28591289f14402e8.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_30d18a0c903d4f01.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_fc34a313d82cd98d.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_3cfa7e4492b032f0.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s18_b394e269b08690b4.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_782c2ece39088ab7.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_eb4dfb833c12cc03.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_b8f8398b74d27b36.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_c77bc45c49e487f0.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_87b0ae69f6b90739.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_97b6409e0f4eb9a9.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s19_8a74f080f9a73a66.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s20_ebf1e89998217539.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s20_628469c38013bdb4.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s20_ba189be65a247237.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s20_302c24b6b8d19c44.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s20_53019ce787f814e4.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s20_9d432c71e8ffde56.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s21_4242b79e6f4b7a02.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s21_1a06b8c62c6582a2.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s21_f42bb95bb7202ea2.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s21_7746f4c376b4fcd7.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s21_cacec0c579e6a24b.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="regression_massive_assets/s22_e723e4b348c9a502.mp4" data-background-video-muted="">
+</section>
+</div>
+</div>
+<script src="regression_massive_assets/reveal.js"></script>
+<script src="regression_massive_assets/notes.js"></script>
+<!-- To include plugins, see: https://revealjs.com/plugins/ -->
+<!-- <script src="index.js"></script> -->
+<script>
+      Reveal.initialize({
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: true,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: true,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+<!-- html_tactile -->
+<style>
+  .reveal .controls { color: #E8C55A !important; }
+  .reveal .progress { color: #E8C55A !important; height: 4px; }
+  #plein-ecran {
+    position: fixed; top: 12px; right: 12px; z-index: 40;
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid rgba(232, 197, 90, 0.7); background: rgba(5, 7, 10, 0.55); color: #E8C55A;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+    opacity: 0.75; transition: opacity 0.2s;
+  }
+  #plein-ecran:hover, #plein-ecran:focus-visible { opacity: 1; outline: 2px solid #E8C55A; outline-offset: 2px; }
+  #plein-ecran svg { width: 22px; height: 22px; }
+  #tourner {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 40;
+    padding: 10px 16px; border-radius: 10px; background: rgba(11, 31, 75, 0.92); color: #F4F6F8;
+    border: 1px solid #E8C55A; font: 500 15px "Fira Sans", system-ui, sans-serif; text-align: center;
+    max-width: 90vw; transition: opacity 0.6s; pointer-events: none;
+  }
+  #tourner[hidden] { display: none; }
+  @media (hover: hover) { #tourner { display: none; } }
+</style>
+<button id="plein-ecran" type="button" aria-label="Plein écran" title="Plein écran (F)">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>
+  </svg>
+</button>
+<div id="tourner" hidden>Tournez le téléphone pour agrandir. Touchez à droite pour avancer, à gauche pour revenir.</div>
+<script>
+(function () {
+  // Toucher (ou cliquer) : à droite, étape suivante ; à gauche, étape précédente.
+  // Les flèches, les liens et le bouton plein écran gardent leur rôle.
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.controls, button, a, .progress')) return;
+    if (e.clientX >= window.innerWidth / 2) Reveal.next(); else Reveal.prev();
+  });
+
+  // Plein écran : bouton et touche F ; en paysage sur un téléphone quand le navigateur le permet.
+  var racine = document.documentElement;
+  var bouton = document.getElementById('plein-ecran');
+  var demande = racine.requestFullscreen || racine.webkitRequestFullscreen;
+  if (!demande) { bouton.hidden = true; }
+  bouton.addEventListener('click', function () {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      return;
+    }
+    var p = demande.call(racine);
+    if (p && p.then && screen.orientation && screen.orientation.lock) {
+      p.then(function () { screen.orientation.lock('landscape').catch(function () {}); }).catch(function () {});
+    }
+  });
+
+  // Un téléphone en portrait : un rappel, quelques secondes.
+  var rappel = document.getElementById('tourner');
+  function verifier() {
+    var portrait = window.matchMedia('(orientation: portrait)').matches;
+    var tactile = window.matchMedia('(hover: none)').matches;
+    if (portrait && tactile) {
+      rappel.hidden = false; rappel.style.opacity = 1;
+      clearTimeout(verifier.t);
+      verifier.t = setTimeout(function () { rappel.style.opacity = 0; setTimeout(function () { rappel.hidden = true; }, 700); }, 5000);
+    } else { rappel.hidden = true; }
+  }
+  window.addEventListener('orientationchange', function () { setTimeout(verifier, 300); });
+  verifier();
+})();
+</script>
+
+</body>
+</html>
