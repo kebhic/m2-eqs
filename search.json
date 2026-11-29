@@ -4,181 +4,349 @@
     "href": "environnement.html",
     "title": "Environnement",
     "section": "",
-    "text": "Préparer Visual Studio Code pour Python Installation, environnement virtuel, première utilisation.\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement Python avec Spyder Miniforge, l’environnement conda du cours, Spyder.\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement R avec RStudio Installer R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\n\n\nmanuel clair sombre projet modèle (.zip)\n\n\n\nÉtape suivanteLangages"
+    "text": "SupportGenreFormats\n\n\nPréparer Visual Studio Code pour Python Installation, environnement virtuel, première utilisation.\n\n\nGuide\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement Python avec Spyder Miniforge, l’environnement conda du cours, Spyder.\n\n\nGuide\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement R avec RStudio Installer R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\n\n\nGuide\n\n\nmanuel clair sombre projet modèle (.zip)\n\n\n\nBloc suivantLangages→",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "1 · Environnement"
+    ]
   },
   {
     "objectID": "environnement.html#les-guides",
     "href": "environnement.html#les-guides",
     "title": "Environnement",
     "section": "",
-    "text": "Préparer Visual Studio Code pour Python Installation, environnement virtuel, première utilisation.\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement Python avec Spyder Miniforge, l’environnement conda du cours, Spyder.\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement R avec RStudio Installer R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\n\n\nmanuel clair sombre projet modèle (.zip)\n\n\n\nÉtape suivanteLangages"
+    "text": "SupportGenreFormats\n\n\nPréparer Visual Studio Code pour Python Installation, environnement virtuel, première utilisation.\n\n\nGuide\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement Python avec Spyder Miniforge, l’environnement conda du cours, Spyder.\n\n\nGuide\n\n\nmanuel clair sombre\n\n\n\n\nPréparer l’environnement R avec RStudio Installer R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\n\n\nGuide\n\n\nmanuel clair sombre projet modèle (.zip)\n\n\n\nBloc suivantLangages→",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "1 · Environnement"
+    ]
+  },
+  {
+    "objectID": "index.html#chiffres",
+    "href": "index.html#chiffres",
+    "title": "M2 EQS · IA et Big Data",
+    "section": "Le semestre en chiffres",
+    "text": "Le semestre en chiffres\n20séances du module, trois par chapitre4séances de SQL avec DuckDB4séances d'économétrie du Big Data109exercices corrigés dans le manuel17présentations animées",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
+  },
+  {
+    "objectID": "index.html#carte",
+    "href": "index.html#carte",
+    "title": "M2 EQS · IA et Big Data",
+    "section": "La carte du semestre",
+    "text": "La carte du semestre\nQuinze semaines, deux créneaux par semaine. Chaque case est une séance ; un clic ouvre le programme.\n\n\nLa carte du semestre : quinze semaines, deux créneaux, une couleur par sorte de séance\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\ncréneau 1\ncréneau 2\nSemaine 1, créneau 1 : S1 Introduction : le Big Data, l'IA et ce coursS1\nSemaine 1, créneau 2 : Installation vérifiée, premiers pas dans l'IDE·\nSemaine 2, créneau 1 : S2 Chapitre 1, sections 1.1 et 1.2 : le Big Data ; beaucoup de données ne veut pas dire de bonnes donnéesS2\nSemaine 2, créneau 2 : SQL, chapitre 1 : interroger une tableSQL\nSemaine 3, créneau 1 : S3 Chapitre 1, sections 1.3 et 1.4 : ranger les données ; stocker et contrôlerS3\nSemaine 3, créneau 2 : S4 Atelier 1 : des déclarations en douane brutes à une table propre ; étude de cas 1.6S4\nSemaine 4, créneau 1 : S5 Chapitre 2, sections 2.1 et 2.2 : répartir les données ; répartir le calcul (MapReduce)S5\nSemaine 4, créneau 2 : SQL, chapitre 2 : résumer (GROUP BY, le MapReduce du SQL)SQL\nSemaine 5, créneau 1 : S6 Chapitre 2, sections 2.3 et 2.4 : Spark ; NoSQL et fluxS6\nSemaine 5, créneau 2 : S7 Atelier 2 : les déclarations en douane sur quatre « machines » ; étude de cas 2.6S7\nSemaine 6, créneau 1 : S8 Chapitre 3, sections 3.1 et 3.2 : la descente de gradient ; bien évaluerS8\nSemaine 6, créneau 2 : SQL, chapitre 3 : relier (jointures, schéma en étoile)SQL\nSemaine 7, créneau 1 : S9 Chapitre 3, sections 3.3 et 3.4 : l'analyse en composantes principales ; arbres et boostingS9\nSemaine 7, créneau 2 : SQL, chapitre 4 : fenêtres et gros fichiers (retards, Parquet, partitions)SQL\nSemaine 8, créneau 1 : Économétrie, séance 1 : la régression sur données massives (X'X par morceaux)ÉCO\nSemaine 8, créneau 2 : S10 Atelier 3 : une régression sur quatre « machines » ; étude de cas 3.6S10\nSemaine 9, créneau 1 : S11 Chapitre 4, sections 4.1 et 4.2 : les séries et les réseaux de neurones ; les textesS11\nSemaine 9, créneau 2 : S12 Chapitre 4, sections 4.3 et 4.4 : les images ; les graphesS12\nSemaine 10, créneau 1 : S13 Atelier 4 : un indice de sentiment à partir de 600 communiqués ; étude de cas 4.6S13\nSemaine 10, créneau 2 : S14 Chapitre 5, sections 5.1 et 5.2 : prévoir n'est pas expliquer ; choisir les contrôles (LASSO)S14\nSemaine 11, créneau 1 : Économétrie, séance 2 : sélectionner les contrôles (seuillage doux, double sélection)ÉCO\nSemaine 11, créneau 2 : S15 Chapitre 5, sections 5.3 et 5.4 : le double apprentissage ; des effets différents selon les unitésS15\nSemaine 12, créneau 1 : Économétrie, séance 3 : effets causaux avec l'apprentissage (double apprentissage)ÉCO\nSemaine 12, créneau 2 : S16 Atelier 5 : un programme lancé dans 20 wilayas sur 48 ; étude de cas 5.6S16\nSemaine 13, créneau 1 : Économétrie, séance 4 : évaluer une politique (double différence, tendances parallèles)ÉCO\nSemaine 13, créneau 2 : S17 Chapitre 6, sections 6.1 et 6.2 : prévoir le mot suivant ; les jetons et l'attentionS17\nSemaine 14, créneau 1 : S18 Chapitre 6, sections 6.3 et 6.4 : la recherche augmentée ; les agents et l'évaluationS18\nSemaine 14, créneau 2 : S19 Atelier 6 : interroger 40 fiches d'un observatoire ; étude de cas 6.6S19\nSemaine 15, créneau 1 : S20 Présentation des projetsS20\nSemaine 15, créneau 2 : Rattrapage, questions sur les projets·\n\n\ncours du moduleatelier, sur machineSQLéconométrieinstallation, projets, rattrapage",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
+  },
+  {
+    "objectID": "index.html#commencer",
+    "href": "index.html#commencer",
+    "title": "M2 EQS · IA et Big Data",
+    "section": "Commencer",
+    "text": "Commencer\n\n  01Préparer son ordinateurPython avec Visual Studio Code ou Spyder, R avec RStudio, puis DuckDB : les guides d'installation.\n  02Suivre le programmeChaque semaine, la séance, son support et ce qu'il faut préparer : le programme du semestre.\n  03Lire le manuelAvant chaque séance de cours, la section du manuel ; après, la fiche de TD du chapitre.",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
+  },
+  {
+    "objectID": "index.html#beamer",
+    "href": "index.html#beamer",
+    "title": "M2 EQS · IA et Big Data",
+    "section": "Ouvrir un Beamer",
+    "text": "Ouvrir un Beamer\nChaque Beamer existe en deux PDF, et les Beamer propres au M2 EQS en présentation animée. Les données, les notations et les nombres sont les mêmes partout.\n\n  clairLe PDF pour une salle éclairée, ou pour l'imprimer.\n  sombreLe PDF pour un écran dans une salle sombre.\n  animéDans le navigateur : → étape suivante, ← étape précédente, F plein écran. Sur un téléphone, touchez à droite pour avancer, à gauche pour revenir.",
+    "crumbs": [
+      "Programme",
+      "Accueil"
+    ]
   },
   {
     "objectID": "big_data.html",
     "href": "big_data.html",
     "title": "IA et Big Data",
     "section": "",
-    "text": "Manuel « IA et Big Data » Six chapitres, 109 exercices corrigés ; en PDF.\n\n\nPDF"
+    "text": "SupportGenreFormats\n\n\nManuel « IA et Big Data » Six chapitres, 109 exercices corrigés ; en PDF.\n\n\nManuel\n\n\nPDF",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · IA et Big Data"
+    ]
   },
   {
     "objectID": "big_data.html#le-manuel",
     "href": "big_data.html#le-manuel",
     "title": "IA et Big Data",
     "section": "",
-    "text": "Manuel « IA et Big Data » Six chapitres, 109 exercices corrigés ; en PDF.\n\n\nPDF"
+    "text": "SupportGenreFormats\n\n\nManuel « IA et Big Data » Six chapitres, 109 exercices corrigés ; en PDF.\n\n\nManuel\n\n\nPDF",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · IA et Big Data"
+    ]
   },
   {
     "objectID": "big_data.html#les-beamer",
     "href": "big_data.html#les-beamer",
     "title": "IA et Big Data",
     "section": "Les Beamer",
-    "text": "Les Beamer\n\n\n\nIntroduction Séance 1.\n\n\nclair sombre animé\n\n\n\n\nChapitre 1 — Le Big Data : d’où viennent les données, comment on les range Séances 2 à 4.\n\n\nclair sombre animé\n\n\n\n\nChapitre 2 — Quand une machine ne suffit plus : Hadoop et Spark Séances 5 à 7.\n\n\nclair sombre animé\n\n\n\n\nChapitre 3 — Apprendre sur de grandes tables Séances 8 à 10.\n\n\nclair sombre animé\n\n\n\n\nChapitre 4 — Séries, textes, images, graphes : l’IA et les données complexes Séances 11 à 13.\n\n\nclair sombre animé\n\n\n\n\nChapitre 5 — Prévoir n’est pas expliquer : l’IA, l’économétrie et la causalité Séances 14 à 16.\n\n\nclair sombre animé\n\n\n\n\nChapitre 6 — L’IA générative : modèles de langue, recherche augmentée, agents Séances 17 à 19.\n\n\nclair sombre animé"
+    "text": "Les Beamer\n\nSupportGenreFormats\n\n\nIntroduction Séance 1.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 1 — Le Big Data : d’où viennent les données, comment on les range Séances 2 à 4.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 2 — Quand une machine ne suffit plus : Hadoop et Spark Séances 5 à 7.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 3 — Apprendre sur de grandes tables Séances 8 à 10.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 4 — Séries, textes, images, graphes : l’IA et les données complexes Séances 11 à 13.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 5 — Prévoir n’est pas expliquer : l’IA, l’économétrie et la causalité Séances 14 à 16.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 6 — L’IA générative : modèles de langue, recherche augmentée, agents Séances 17 à 19.\n\n\nBeamer\n\n\nclair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · IA et Big Data"
+    ]
   },
   {
     "objectID": "big_data.html#les-fiches-de-td",
     "href": "big_data.html#les-fiches-de-td",
     "title": "IA et Big Data",
     "section": "Les fiches de TD",
-    "text": "Les fiches de TD\n\n\n\nFiche du chapitre 1\n\n\nfiche\n\n\n\n\nFiche du chapitre 2\n\n\nfiche\n\n\n\n\nFiche du chapitre 3\n\n\nfiche\n\n\n\n\nFiche du chapitre 4\n\n\nfiche\n\n\n\n\nFiche du chapitre 5\n\n\nfiche\n\n\n\n\nFiche du chapitre 6\n\n\nfiche\n\n\n\nÉtape précédenteÉconométrieÉtape suivanteMémoires"
+    "text": "Les fiches de TD\n\nSupportGenreFormats\n\n\nFiche du chapitre 1\n\n\nFiche de TD\n\n\nfiche\n\n\n\n\nFiche du chapitre 2\n\n\nFiche de TD\n\n\nfiche\n\n\n\n\nFiche du chapitre 3\n\n\nFiche de TD\n\n\nfiche\n\n\n\n\nFiche du chapitre 4\n\n\nFiche de TD\n\n\nfiche\n\n\n\n\nFiche du chapitre 5\n\n\nFiche de TD\n\n\nfiche\n\n\n\n\nFiche du chapitre 6\n\n\nFiche de TD\n\n\nfiche\n\n\n\n←Bloc précédentÉconométrieBloc suivantMémoires→",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "4 · IA et Big Data"
+    ]
   },
   {
     "objectID": "programme.html",
     "href": "programme.html",
     "title": "Programme du semestre",
     "section": "",
-    "text": "Le parcours du semestre, séance par séance : le support à projeter, sa durée, ce qu’il faut préparer. Le module « IA et Big Data » en est le fil : vingt séances, trois par chapitre du manuel. Le cours de SQL et les séances d’économétrie du Big Data s’y glissent au moment où le manuel en a besoin. Les mémoires se lancent en parallèle, dès les premières semaines.\nHypothèse de calendrier, à adapter à celui de la faculté. Quinze semaines, deux créneaux de 1 h 30 par semaine, en salle machine de préférence : les ateliers, le SQL et l’économétrie se font sur machine. La séance Quarto et les séances d’information sur les mémoires s’ajoutent hors module.\nLes Beamer existent en deux thèmes : on projette _clair.pdf (salle éclairée) ou _sombre.pdf."
+    "text": "Le parcours du semestre, séance par séance : le support à projeter, sa durée, ce qu’il faut préparer. Le module « IA et Big Data » en est le fil : vingt séances, trois par chapitre du manuel. Le cours de SQL et les séances d’économétrie du Big Data s’y glissent au moment où le manuel en a besoin. Les mémoires se lancent en parallèle, dès les premières semaines.\nHypothèse de calendrier, à adapter à celui de la faculté. Quinze semaines, deux créneaux de 1 h 30 par semaine, en salle machine de préférence : les ateliers, le SQL et l’économétrie se font sur machine. La séance Quarto et les séances d’information sur les mémoires s’ajoutent hors module.\nLes Beamer existent en deux thèmes : on projette _clair.pdf (salle éclairée) ou _sombre.pdf.",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
   },
   {
     "objectID": "programme.html#avant-la-première-séance-en-autonomie",
     "href": "programme.html#avant-la-première-séance-en-autonomie",
     "title": "Programme du semestre",
     "section": "Avant la première séance (en autonomie)",
-    "text": "Avant la première séance (en autonomie)\n\n\n\n\n\n\n\n\nÀ faire\nSupport\nDurée\n\n\n\n\nInstaller Python 3.15.2 et VS Code, créer l’environnement .venv\nguide vscode\n1 h à 2 h\n\n\nou installer Python 3.12 et Spyder (voie conda)\nguide spyder\n1 h à 2 h\n\n\nInstaller R 4.6 et RStudio, créer son premier projet, relier RStudio au Python du cours\nguide rstudio, étapes 1 à 46\n1 h à 1 h 30\n\n\nInstaller DuckDB pour Python et pour R\nclair sombre animé, section 2\n15 min"
+    "text": "Avant la première séance (en autonomie)\n\n\n\nÀ faire\nSupport\nDurée\n\n\n\n\nInstaller Python 3.15.2 et VS Code, créer l’environnement .venv\nguide vscode\n1 h à 2 h\n\n\nou installer Python 3.12 et Spyder (voie conda)\nguide spyder\n1 h à 2 h\n\n\nInstaller R 4.6 et RStudio, créer son premier projet, relier RStudio au Python du cours\nguide rstudio, étapes 1 à 46\n1 h à 1 h 30\n\n\nInstaller DuckDB pour Python et pour R\nclair sombre animé, section 2\n15 min",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
   },
   {
     "objectID": "programme.html#les-quinze-semaines",
     "href": "programme.html#les-quinze-semaines",
     "title": "Programme du semestre",
     "section": "Les quinze semaines",
-    "text": "Les quinze semaines\n\n\n\n\n\n\n\n\n\n\n\nSem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\n1\nS1 Introduction : le Big Data, l’IA et ce cours\nclair sombre animé\n1 h 30\nRien\n\n\n1\n2\nInstallation vérifiée, premiers pas dans l’IDE\nclair sombre (ou Spyder) ; chapitres 1 de R et de Python (01_langages/*/ch1/)\n1 h 30\nLes guides, chez soi\n\n\n2\n1\nS2 Chapitre 1, sections 1.1 et 1.2 : le Big Data ; beaucoup de données ne veut pas dire de bonnes données\nclair sombre animé (1re partie)\n1 h 30\n« Comment lire ce livre », au début du manuel\n\n\n2\n2\nSQL, chapitre 1 : interroger une table\nclair sombre animé\n1 h 30\nDuckDB installé\n\n\n3\n1\nS3 Chapitre 1, sections 1.3 et 1.4 : ranger les données ; stocker et contrôler\nbeamer_chapitre_1 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 1\n\n\n3\n2\nS4 Atelier 1 : des déclarations en douane brutes à une table propre ; étude de cas 1.6\nbeamer_chapitre_1 (section 5) ; manuel, sections 1.5 et 1.6 ; 03_big_data/manuel/sql/ch1_atelier.sql\n1 h 30\nFiche td chapitre 1\n\n\n4\n1\nS5 Chapitre 2, sections 2.1 et 2.2 : répartir les données ; répartir le calcul (MapReduce)\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n4\n2\nSQL, chapitre 2 : résumer (GROUP BY, le MapReduce du SQL)\nclair sombre animé\n1 h 30\nPolycopié SQL, chapitre 1\n\n\n5\n1\nS6 Chapitre 2, sections 2.3 et 2.4 : Spark ; NoSQL et flux\nbeamer_chapitre_2 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 2\n\n\n5\n2\nS7 Atelier 2 : les déclarations en douane sur quatre « machines » ; étude de cas 2.6\nbeamer_chapitre_2 (section 5) ; manuel, sections 2.5 et 2.6 ; 03_big_data/manuel/sql/ch2_atelier.sql\n1 h 30\nFiche td chapitre 2\n\n\n6\n1\nS8 Chapitre 3, sections 3.1 et 3.2 : la descente de gradient ; bien évaluer\nclair sombre animé (1re partie)\n1 h 30\nLire « Relation fondamentale », chapitres 1 et 2\n\n\n6\n2\nSQL, chapitre 3 : relier (jointures, schéma en étoile)\nclair sombre animé\n1 h 30\nManuel, section 1.3\n\n\n7\n1\nS9 Chapitre 3, sections 3.3 et 3.4 : l’analyse en composantes principales ; arbres et boosting\nbeamer_chapitre_3 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 3\n\n\n7\n2\nSQL, chapitre 4 : fenêtres et gros fichiers (retards, Parquet, partitions)\nclair sombre animé\n1 h 30\nPolycopié SQL, chapitres 2 et 3\n\n\n8\n1\nÉconométrie, séance 1 : la régression sur données massives (X'X par morceaux)\nclair sombre animé\n1 h 30\nCours R, chapitre 7 ; cours Python, chapitre 7\n\n\n8\n2\nS10 Atelier 3 : une régression sur quatre « machines » ; étude de cas 3.6\nbeamer_chapitre_3 (section 5) ; manuel, sections 3.5 et 3.6\n1 h 30\nFiche td chapitre 3\n\n\n9\n1\nS11 Chapitre 4, sections 4.1 et 4.2 : les séries et les réseaux de neurones ; les textes\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n9\n2\nS12 Chapitre 4, sections 4.3 et 4.4 : les images ; les graphes\nbeamer_chapitre_4 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 4\n\n\n10\n1\nS13 Atelier 4 : un indice de sentiment à partir de 600 communiqués ; étude de cas 4.6\nbeamer_chapitre_4 (section 5) ; manuel, sections 4.5 et 4.6\n1 h 30\nFiche td chapitre 4\n\n\n10\n2\nS14 Chapitre 5, sections 5.1 et 5.2 : prévoir n’est pas expliquer ; choisir les contrôles (LASSO)\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n11\n1\nÉconométrie, séance 2 : sélectionner les contrôles (seuillage doux, double sélection)\nclair sombre animé\n1 h 30\nManuel, section 5.2\n\n\n11\n2\nS15 Chapitre 5, sections 5.3 et 5.4 : le double apprentissage ; des effets différents selon les unités\nbeamer_chapitre_5 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 5\n\n\n12\n1\nÉconométrie, séance 3 : effets causaux avec l’apprentissage (double apprentissage)\nclair sombre animé\n1 h 30\nManuel, sections 5.3 et 5.4\n\n\n12\n2\nS16 Atelier 5 : un programme lancé dans 20 wilayas sur 48 ; étude de cas 5.6\nbeamer_chapitre_5 (section 5) ; manuel, sections 5.5 et 5.6\n1 h 30\nFiche td chapitre 5\n\n\n13\n1\nÉconométrie, séance 4 : évaluer une politique (double différence, tendances parallèles)\nclair sombre animé\n1 h 30\nAtelier 5\n\n\n13\n2\nS17 Chapitre 6, sections 6.1 et 6.2 : prévoir le mot suivant ; les jetons et l’attention\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n14\n1\nS18 Chapitre 6, sections 6.3 et 6.4 : la recherche augmentée ; les agents et l’évaluation\nbeamer_chapitre_6 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 6\n\n\n14\n2\nS19 Atelier 6 : interroger 40 fiches d’un observatoire ; étude de cas 6.6\nbeamer_chapitre_6 (section 5) ; manuel, sections 6.5 et 6.6\n1 h 30\nFiche td chapitre 6\n\n\n15\n1\nS20 Présentation des projets\nLes travaux des étudiants : un projet de mémoire d’un chapitre (données, méthode, premiers résultats)\n1 h 30\nLe projet\n\n\n15\n2\nRattrapage, questions sur les projets\n—\n1 h 30\n—\n\n\n\nLes numéros S1 à S20 sont ceux de la diapositive « L’organisation du cours » du Beamer d’introduction. Chaque chapitre du manuel prend trois séances : deux de cours (deux sections chacune), puis une d’atelier, sur machine, avec l’étude de cas. Les ateliers et les études de cas se font en R, en Python ou en SQL : les trois versions donnent les mêmes résultats. La fiche de TD de chaque chapitre se fait en TD ou à la maison ; ses corrigés sont à la fin du chapitre, dans le manuel.\nLe SQL vient tôt, parce que chaque atelier a aussi sa version en SQL, avec DuckDB : le chapitre 1 avant l’atelier 1, le chapitre 2 avec MapReduce, les chapitres 3 et 4 avant l’étude de cas du chapitre 3, qui prévoit à partir de retards. Les séances d’économétrie suivent le manuel : la régression sur données massives prépare l’atelier 3 ; les trois autres prolongent le chapitre 5, section par section."
+    "text": "Les quinze semaines\n\n\nLa carte du semestre : quinze semaines, deux créneaux, une couleur par sorte de séance\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\ncréneau 1\ncréneau 2\nSemaine 1, créneau 1 : S1 Introduction : le Big Data, l'IA et ce coursS1\nSemaine 1, créneau 2 : Installation vérifiée, premiers pas dans l'IDE·\nSemaine 2, créneau 1 : S2 Chapitre 1, sections 1.1 et 1.2 : le Big Data ; beaucoup de données ne veut pas dire de bonnes donnéesS2\nSemaine 2, créneau 2 : SQL, chapitre 1 : interroger une tableSQL\nSemaine 3, créneau 1 : S3 Chapitre 1, sections 1.3 et 1.4 : ranger les données ; stocker et contrôlerS3\nSemaine 3, créneau 2 : S4 Atelier 1 : des déclarations en douane brutes à une table propre ; étude de cas 1.6S4\nSemaine 4, créneau 1 : S5 Chapitre 2, sections 2.1 et 2.2 : répartir les données ; répartir le calcul (MapReduce)S5\nSemaine 4, créneau 2 : SQL, chapitre 2 : résumer (GROUP BY, le MapReduce du SQL)SQL\nSemaine 5, créneau 1 : S6 Chapitre 2, sections 2.3 et 2.4 : Spark ; NoSQL et fluxS6\nSemaine 5, créneau 2 : S7 Atelier 2 : les déclarations en douane sur quatre « machines » ; étude de cas 2.6S7\nSemaine 6, créneau 1 : S8 Chapitre 3, sections 3.1 et 3.2 : la descente de gradient ; bien évaluerS8\nSemaine 6, créneau 2 : SQL, chapitre 3 : relier (jointures, schéma en étoile)SQL\nSemaine 7, créneau 1 : S9 Chapitre 3, sections 3.3 et 3.4 : l'analyse en composantes principales ; arbres et boostingS9\nSemaine 7, créneau 2 : SQL, chapitre 4 : fenêtres et gros fichiers (retards, Parquet, partitions)SQL\nSemaine 8, créneau 1 : Économétrie, séance 1 : la régression sur données massives (X'X par morceaux)ÉCO\nSemaine 8, créneau 2 : S10 Atelier 3 : une régression sur quatre « machines » ; étude de cas 3.6S10\nSemaine 9, créneau 1 : S11 Chapitre 4, sections 4.1 et 4.2 : les séries et les réseaux de neurones ; les textesS11\nSemaine 9, créneau 2 : S12 Chapitre 4, sections 4.3 et 4.4 : les images ; les graphesS12\nSemaine 10, créneau 1 : S13 Atelier 4 : un indice de sentiment à partir de 600 communiqués ; étude de cas 4.6S13\nSemaine 10, créneau 2 : S14 Chapitre 5, sections 5.1 et 5.2 : prévoir n'est pas expliquer ; choisir les contrôles (LASSO)S14\nSemaine 11, créneau 1 : Économétrie, séance 2 : sélectionner les contrôles (seuillage doux, double sélection)ÉCO\nSemaine 11, créneau 2 : S15 Chapitre 5, sections 5.3 et 5.4 : le double apprentissage ; des effets différents selon les unitésS15\nSemaine 12, créneau 1 : Économétrie, séance 3 : effets causaux avec l'apprentissage (double apprentissage)ÉCO\nSemaine 12, créneau 2 : S16 Atelier 5 : un programme lancé dans 20 wilayas sur 48 ; étude de cas 5.6S16\nSemaine 13, créneau 1 : Économétrie, séance 4 : évaluer une politique (double différence, tendances parallèles)ÉCO\nSemaine 13, créneau 2 : S17 Chapitre 6, sections 6.1 et 6.2 : prévoir le mot suivant ; les jetons et l'attentionS17\nSemaine 14, créneau 1 : S18 Chapitre 6, sections 6.3 et 6.4 : la recherche augmentée ; les agents et l'évaluationS18\nSemaine 14, créneau 2 : S19 Atelier 6 : interroger 40 fiches d'un observatoire ; étude de cas 6.6S19\nSemaine 15, créneau 1 : S20 Présentation des projetsS20\nSemaine 15, créneau 2 : Rattrapage, questions sur les projets·\n\n\ncours du moduleatelier, sur machineSQLéconométrieinstallation, projets, rattrapage\n\n\n\nSem.\nCréneau\nSéance\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\n1\n S1 Introduction : le Big Data, l’IA et ce cours\nclair sombre animé\n1 h 30\nRien\n\n\n1\n2\n Installation vérifiée, premiers pas dans l’IDE\nclair sombre (ou Spyder) ; chapitres 1 de R et de Python (01_langages/*/ch1/)\n1 h 30\nLes guides, chez soi\n\n\n2\n1\n S2 Chapitre 1, sections 1.1 et 1.2 : le Big Data ; beaucoup de données ne veut pas dire de bonnes données\nclair sombre animé (1re partie)\n1 h 30\n« Comment lire ce livre », au début du manuel\n\n\n2\n2\n SQL, chapitre 1 : interroger une table\nclair sombre animé\n1 h 30\nDuckDB installé\n\n\n3\n1\n S3 Chapitre 1, sections 1.3 et 1.4 : ranger les données ; stocker et contrôler\nbeamer_chapitre_1 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 1\n\n\n3\n2\n S4 Atelier 1 : des déclarations en douane brutes à une table propre ; étude de cas 1.6\nbeamer_chapitre_1 (section 5) ; manuel, sections 1.5 et 1.6 ; 03_big_data/manuel/sql/ch1_atelier.sql\n1 h 30\nFiche td chapitre 1\n\n\n4\n1\n S5 Chapitre 2, sections 2.1 et 2.2 : répartir les données ; répartir le calcul (MapReduce)\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n4\n2\n SQL, chapitre 2 : résumer (GROUP BY, le MapReduce du SQL)\nclair sombre animé\n1 h 30\nPolycopié SQL, chapitre 1\n\n\n5\n1\n S6 Chapitre 2, sections 2.3 et 2.4 : Spark ; NoSQL et flux\nbeamer_chapitre_2 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 2\n\n\n5\n2\n S7 Atelier 2 : les déclarations en douane sur quatre « machines » ; étude de cas 2.6\nbeamer_chapitre_2 (section 5) ; manuel, sections 2.5 et 2.6 ; 03_big_data/manuel/sql/ch2_atelier.sql\n1 h 30\nFiche td chapitre 2\n\n\n6\n1\n S8 Chapitre 3, sections 3.1 et 3.2 : la descente de gradient ; bien évaluer\nclair sombre animé (1re partie)\n1 h 30\nLire « Relation fondamentale », chapitres 1 et 2\n\n\n6\n2\n SQL, chapitre 3 : relier (jointures, schéma en étoile)\nclair sombre animé\n1 h 30\nManuel, section 1.3\n\n\n7\n1\n S9 Chapitre 3, sections 3.3 et 3.4 : l’analyse en composantes principales ; arbres et boosting\nbeamer_chapitre_3 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 3\n\n\n7\n2\n SQL, chapitre 4 : fenêtres et gros fichiers (retards, Parquet, partitions)\nclair sombre animé\n1 h 30\nPolycopié SQL, chapitres 2 et 3\n\n\n8\n1\n Économétrie, séance 1 : la régression sur données massives (X'X par morceaux)\nclair sombre animé\n1 h 30\nCours R, chapitre 7 ; cours Python, chapitre 7\n\n\n8\n2\n S10 Atelier 3 : une régression sur quatre « machines » ; étude de cas 3.6\nbeamer_chapitre_3 (section 5) ; manuel, sections 3.5 et 3.6\n1 h 30\nFiche td chapitre 3\n\n\n9\n1\n S11 Chapitre 4, sections 4.1 et 4.2 : les séries et les réseaux de neurones ; les textes\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n9\n2\n S12 Chapitre 4, sections 4.3 et 4.4 : les images ; les graphes\nbeamer_chapitre_4 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 4\n\n\n10\n1\n S13 Atelier 4 : un indice de sentiment à partir de 600 communiqués ; étude de cas 4.6\nbeamer_chapitre_4 (section 5) ; manuel, sections 4.5 et 4.6\n1 h 30\nFiche td chapitre 4\n\n\n10\n2\n S14 Chapitre 5, sections 5.1 et 5.2 : prévoir n’est pas expliquer ; choisir les contrôles (LASSO)\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n11\n1\n Économétrie, séance 2 : sélectionner les contrôles (seuillage doux, double sélection)\nclair sombre animé\n1 h 30\nManuel, section 5.2\n\n\n11\n2\n S15 Chapitre 5, sections 5.3 et 5.4 : le double apprentissage ; des effets différents selon les unités\nbeamer_chapitre_5 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 5\n\n\n12\n1\n Économétrie, séance 3 : effets causaux avec l’apprentissage (double apprentissage)\nclair sombre animé\n1 h 30\nManuel, sections 5.3 et 5.4\n\n\n12\n2\n S16 Atelier 5 : un programme lancé dans 20 wilayas sur 48 ; étude de cas 5.6\nbeamer_chapitre_5 (section 5) ; manuel, sections 5.5 et 5.6\n1 h 30\nFiche td chapitre 5\n\n\n13\n1\n Économétrie, séance 4 : évaluer une politique (double différence, tendances parallèles)\nclair sombre animé\n1 h 30\nAtelier 5\n\n\n13\n2\n S17 Chapitre 6, sections 6.1 et 6.2 : prévoir le mot suivant ; les jetons et l’attention\nclair sombre animé (1re partie)\n1 h 30\n—\n\n\n14\n1\n S18 Chapitre 6, sections 6.3 et 6.4 : la recherche augmentée ; les agents et l’évaluation\nbeamer_chapitre_6 (2e partie)\n1 h 30\nExercices de compréhension du chapitre 6\n\n\n14\n2\n S19 Atelier 6 : interroger 40 fiches d’un observatoire ; étude de cas 6.6\nbeamer_chapitre_6 (section 5) ; manuel, sections 6.5 et 6.6\n1 h 30\nFiche td chapitre 6\n\n\n15\n1\n S20 Présentation des projets\nLes travaux des étudiants : un projet de mémoire d’un chapitre (données, méthode, premiers résultats)\n1 h 30\nLe projet\n\n\n15\n2\n Rattrapage, questions sur les projets\n—\n1 h 30\n—\n\n\n\nLes numéros S1 à S20 sont ceux de la diapositive « L’organisation du cours » du Beamer d’introduction. Chaque chapitre du manuel prend trois séances : deux de cours (deux sections chacune), puis une d’atelier, sur machine, avec l’étude de cas. Les ateliers et les études de cas se font en R, en Python ou en SQL : les trois versions donnent les mêmes résultats. La fiche de TD de chaque chapitre se fait en TD ou à la maison ; ses corrigés sont à la fin du chapitre, dans le manuel.\nLe SQL vient tôt, parce que chaque atelier a aussi sa version en SQL, avec DuckDB : le chapitre 1 avant l’atelier 1, le chapitre 2 avec MapReduce, les chapitres 3 et 4 avant l’étude de cas du chapitre 3, qui prévoit à partir de retards. Les séances d’économétrie suivent le manuel : la régression sur données massives prépare l’atelier 3 ; les trois autres prolongent le chapitre 5, section par section.",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
   },
   {
     "objectID": "programme.html#les-séances-hors-module-quarto-et-mémoires",
     "href": "programme.html#les-séances-hors-module-quarto-et-mémoires",
     "title": "Programme du semestre",
     "section": "Les séances hors module : Quarto et mémoires",
-    "text": "Les séances hors module : Quarto et mémoires\n\n\n\n\n\n\n\n\n\nQuand\nSéance\nSupport\nDurée\n\n\n\n\nSemaine 2\nÉcrire avec Quarto : un rapport PDF et une présentation Beamer, avec R et Python (les trois spécialités)\nclair sombre, étapes 47 à 61 ; manuel guide rstudio, chapitres 9 à 13 ; projet modèle premier_projet/\n1 h 30\n\n\nSemaine 2 ou 3\nChoisir son thème de mémoire (les trois spécialités)\nclair sombre animé ; polycopié themes memoires\n1 h 30\n\n\nSemaine 3 ou 4\nLe mémoire « projet d’entreprise » (Startup ou PME) et les quatre projets du M2 EQS\nclair sombre animé ; guide et gabarit\n1 h 30\n\n\n\nLa séance Quarto vient tôt : les comptes rendus d’atelier, les projets de la semaine 15 et le mémoire s’écrivent ensuite en Quarto. Le guide RStudio est le même pour les Master 2 EQS, EA et FCI.\nLe dépôt des projets d’entreprise auprès de la cellule d’orientation se fait en octobre et novembre (date fixée par l’université) : la seconde séance doit la précéder."
+    "text": "Les séances hors module : Quarto et mémoires\n\n\n\nQuand\nSéance\nSupport\nDurée\n\n\n\n\nSemaine 2\nÉcrire avec Quarto : un rapport PDF et une présentation Beamer, avec R et Python (les trois spécialités)\nclair sombre, étapes 47 à 61 ; manuel guide rstudio, chapitres 9 à 13 ; projet modèle premier_projet/\n1 h 30\n\n\nSemaine 2 ou 3\nChoisir son thème de mémoire (les trois spécialités)\nclair sombre animé ; polycopié themes memoires\n1 h 30\n\n\nSemaine 3 ou 4\nLe mémoire « projet d’entreprise » (Startup ou PME) et les quatre projets du M2 EQS\nclair sombre animé ; guide et gabarit\n1 h 30\n\n\n\nLa séance Quarto vient tôt : les comptes rendus d’atelier, les projets de la semaine 15 et le mémoire s’écrivent ensuite en Quarto. Le guide RStudio est le même pour les Master 2 EQS, EA et FCI.\nLe dépôt des projets d’entreprise auprès de la cellule d’orientation se fait en octobre et novembre (date fixée par l’université) : la seconde séance doit la précéder.",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
   },
   {
     "objectID": "programme.html#les-supports-dappui",
     "href": "programme.html#les-supports-dappui",
     "title": "Programme du semestre",
     "section": "Les supports d’appui",
-    "text": "Les supports d’appui\n\nCours SQL (01_langages/sql/) : le polycopié sql polycopie reprend les quatre chapitres, avec les exercices et leurs corrigés ; le TP sql tp (un tableau de bord des importations, du fichier brut au fichier Parquet partitionné) se fait après le chapitre 4, en autonomie.\nCours R et Python (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 5 (data.frame, pandas) préparent l’atelier 1 ; les chapitres 7 (lm, statsmodels) préparent la première séance d’économétrie ; les chapitres 8 préparent les chapitres 3 et 4 du manuel. Le TP de 2 h clair sombre est le point de départ de qui n’a jamais écrit de Python.\n« Relation fondamentale » (relation fondamentale) : le document de cadrage qui relie l’économétrie, l’apprentissage automatique et le deep learning ; à lire pendant le chapitre 3 (apprendre, c’est rendre une erreur la plus petite possible), à relire au chapitre 5 (le LASSO ajoute une pénalité).\nManuel (manuel v06) : la référence de chaque séance de cours ; 109 exercices corrigés, un projet de mémoire par chapitre."
+    "text": "Les supports d’appui\n\nCours SQL (01_langages/sql/) : le polycopié sql polycopie reprend les quatre chapitres, avec les exercices et leurs corrigés ; le TP sql tp (un tableau de bord des importations, du fichier brut au fichier Parquet partitionné) se fait après le chapitre 4, en autonomie.\nCours R et Python (01_langages/r/, 01_langages/python/) : la remise à niveau, en autonomie. Les chapitres 5 (data.frame, pandas) préparent l’atelier 1 ; les chapitres 7 (lm, statsmodels) préparent la première séance d’économétrie ; les chapitres 8 préparent les chapitres 3 et 4 du manuel. Le TP de 2 h clair sombre est le point de départ de qui n’a jamais écrit de Python.\n« Relation fondamentale » (relation fondamentale) : le document de cadrage qui relie l’économétrie, l’apprentissage automatique et le deep learning ; à lire pendant le chapitre 3 (apprendre, c’est rendre une erreur la plus petite possible), à relire au chapitre 5 (le LASSO ajoute une pénalité).\nManuel (manuel v06) : la référence de chaque séance de cours ; 109 exercices corrigés, un projet de mémoire par chapitre.",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
   },
   {
     "objectID": "programme.html#les-volumes",
     "href": "programme.html#les-volumes",
     "title": "Programme du semestre",
     "section": "Les volumes",
-    "text": "Les volumes\n\n\n\nBloc\nSéances\nHeures\n\n\n\n\nIA et Big Data (cours, ateliers, projets)\n20\n30 h\n\n\nSQL\n4\n6 h\n\n\nÉconométrie du Big Data\n4\n6 h\n\n\nInstallation vérifiée et rattrapage\n2\n3 h\n\n\nQuarto et mémoires (hors module)\n3\n4 h 30"
+    "text": "Les volumes\n\n\n\nBloc\nSéances\nHeures\n\n\n\n\nIA et Big Data (cours, ateliers, projets)\n20\n30 h\n\n\nSQL\n4\n6 h\n\n\nÉconométrie du Big Data\n4\n6 h\n\n\nInstallation vérifiée et rattrapage\n2\n3 h\n\n\nQuarto et mémoires (hors module)\n3\n4 h 30",
+    "crumbs": [
+      "Programme",
+      "Programme du semestre"
+    ]
   },
   {
     "objectID": "enseignant.html",
     "href": "enseignant.html",
     "title": "L’enseignant",
     "section": "",
-    "text": "Hicham Kebieche\n    Enseignant-chercheur en économie quantitative, Université Abderrahmane Mira de Béjaïa (FSECSG)."
+    "text": "Hicham Kebieche\n    Enseignant-chercheur en économie quantitative, Université Abderrahmane Mira de Béjaïa (FSECSG).",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
   },
   {
     "objectID": "enseignant.html#ce-que-jenseigne",
     "href": "enseignant.html#ce-que-jenseigne",
     "title": "L’enseignant",
     "section": "Ce que j’enseigne",
-    "text": "Ce que j’enseigne\nEn licence et en master : la programmation avec R et Python, l’économétrie, la statistique et la science des données. Pour le Master 2 Économie Quantitative et Statistique, ce site réunit le cours « IA et Big Data », le cours de SQL, l’économétrie du Big Data, les langages et l’encadrement des mémoires."
+    "text": "Ce que j’enseigne\nEn licence et en master : la programmation avec R et Python, l’économétrie, la statistique et la science des données. Pour le Master 2 Économie Quantitative et Statistique, ce site réunit le cours « IA et Big Data », le cours de SQL, l’économétrie du Big Data, les langages et l’encadrement des mémoires.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
   },
   {
     "objectID": "enseignant.html#mes-recherches",
     "href": "enseignant.html#mes-recherches",
     "title": "L’enseignant",
     "section": "Mes recherches",
-    "text": "Mes recherches\nL’économétrie, les méthodes du Big Data et la macroéconomie appliquée, avec un accent sur l’économie algérienne. J’encadre aussi des mémoires de master, de recherche ou de projet d’entreprise : voir la page Mémoires."
+    "text": "Mes recherches\nL’économétrie, les méthodes du Big Data et la macroéconomie appliquée, avec un accent sur l’économie algérienne. J’encadre aussi des mémoires de master, de recherche ou de projet d’entreprise : voir la page Mémoires.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
   },
   {
     "objectID": "enseignant.html#comment-ces-supports-sont-faits",
     "href": "enseignant.html#comment-ces-supports-sont-faits",
     "title": "L’enseignant",
     "section": "Comment ces supports sont faits",
-    "text": "Comment ces supports sont faits\nChaque séance part d’une question économique, la calcule à la main, puis la programme en R, en Python et en SQL. Les nombres des Beamer, du manuel et des présentations animées sont les mêmes partout, et viennent toujours des calculs."
+    "text": "Comment ces supports sont faits\nChaque séance part d’une question économique, la calcule à la main, puis la programme en R, en Python et en SQL. Les nombres des Beamer, du manuel et des présentations animées sont les mêmes partout, et viennent toujours des calculs.",
+    "crumbs": [
+      "Programme",
+      "Ressources",
+      "L'enseignant"
+    ]
   },
   {
     "objectID": "memoires.html",
     "href": "memoires.html",
     "title": "Mémoires",
     "section": "",
-    "text": "Thèmes de mémoire Les thèmes adossés aux modules, les projets d’entreprise, la première liste.\n\n\npolycopié clair sombre animé"
+    "text": "SupportGenreFormats\n\n\nThèmes de mémoire Les thèmes adossés aux modules, les projets d’entreprise, la première liste.\n\n\nPolycopié\n\n\npolycopié clair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Mémoires"
+    ]
   },
   {
     "objectID": "memoires.html#les-thèmes",
     "href": "memoires.html#les-thèmes",
     "title": "Mémoires",
     "section": "",
-    "text": "Thèmes de mémoire Les thèmes adossés aux modules, les projets d’entreprise, la première liste.\n\n\npolycopié clair sombre animé"
+    "text": "SupportGenreFormats\n\n\nThèmes de mémoire Les thèmes adossés aux modules, les projets d’entreprise, la première liste.\n\n\nPolycopié\n\n\npolycopié clair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Mémoires"
+    ]
   },
   {
     "objectID": "memoires.html#le-mémoire-projet-dentreprise",
     "href": "memoires.html#le-mémoire-projet-dentreprise",
     "title": "Mémoires",
     "section": "Le mémoire « projet d’entreprise »",
-    "text": "Le mémoire « projet d’entreprise »\n\n\n\nGuide du mémoire et catalogue des projets EQS Cadre, parcours, annexe en six axes, BMC, prototype, notation, calendrier.\n\n\nguide clair sombre animé\n\n\n\n\nGabarit Quarto du mémoire Dossier autonome à copier : page de garde, partie théorique, annexe, plan financier calculé en R.\n\n\ngabarit (.zip) exemple compilé\n\n\n\nÉtape précédenteIA et Big Data"
+    "text": "Le mémoire « projet d’entreprise »\n\nSupportGenreFormats\n\n\nGuide du mémoire et catalogue des projets EQS Cadre, parcours, annexe en six axes, BMC, prototype, notation, calendrier.\n\n\nGuide\n\n\nguide clair sombre animé\n\n\n\n\nGabarit Quarto du mémoire Dossier autonome à copier : page de garde, partie théorique, annexe, plan financier calculé en R.\n\n\nGabarit\n\n\ngabarit (.zip) exemple compilé\n\n\n\n←Bloc précédentIA et Big Data",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "5 · Mémoires"
+    ]
   },
   {
     "objectID": "econometrie.html",
     "href": "econometrie.html",
     "title": "Économétrie",
     "section": "",
-    "text": "Séance 1 — Régression sur données massives X'X par morceaux, descente de gradient par lots, le même résultat que lm().\n\n\nclair sombre animé\n\n\n\n\nSéance 2 — Sélectionner les contrôles Le LASSO, le seuillage doux, la double sélection.\n\n\nclair sombre animé\n\n\n\n\nSéance 3 — Effets causaux avec l’apprentissage automatique Biais de sélection, double apprentissage, effets différents selon les unités.\n\n\nclair sombre animé\n\n\n\n\nSéance 4 — Évaluer une politique : la double différence Panel de wilayas, tendances parallèles, LaLonde.\n\n\nclair sombre animé"
+    "text": "SupportGenreFormats\n\n\nSéance 1 — Régression sur données massives X'X par morceaux, descente de gradient par lots, le même résultat que lm().\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nSéance 2 — Sélectionner les contrôles Le LASSO, le seuillage doux, la double sélection.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nSéance 3 — Effets causaux avec l’apprentissage automatique Biais de sélection, double apprentissage, effets différents selon les unités.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nSéance 4 — Évaluer une politique : la double différence Panel de wilayas, tendances parallèles, LaLonde.\n\n\nBeamer\n\n\nclair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "3 · Économétrie"
+    ]
   },
   {
     "objectID": "econometrie.html#les-séances",
     "href": "econometrie.html#les-séances",
     "title": "Économétrie",
     "section": "",
-    "text": "Séance 1 — Régression sur données massives X'X par morceaux, descente de gradient par lots, le même résultat que lm().\n\n\nclair sombre animé\n\n\n\n\nSéance 2 — Sélectionner les contrôles Le LASSO, le seuillage doux, la double sélection.\n\n\nclair sombre animé\n\n\n\n\nSéance 3 — Effets causaux avec l’apprentissage automatique Biais de sélection, double apprentissage, effets différents selon les unités.\n\n\nclair sombre animé\n\n\n\n\nSéance 4 — Évaluer une politique : la double différence Panel de wilayas, tendances parallèles, LaLonde.\n\n\nclair sombre animé"
+    "text": "SupportGenreFormats\n\n\nSéance 1 — Régression sur données massives X'X par morceaux, descente de gradient par lots, le même résultat que lm().\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nSéance 2 — Sélectionner les contrôles Le LASSO, le seuillage doux, la double sélection.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nSéance 3 — Effets causaux avec l’apprentissage automatique Biais de sélection, double apprentissage, effets différents selon les unités.\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nSéance 4 — Évaluer une politique : la double différence Panel de wilayas, tendances parallèles, LaLonde.\n\n\nBeamer\n\n\nclair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "3 · Économétrie"
+    ]
   },
   {
     "objectID": "econometrie.html#le-document-de-cadrage",
     "href": "econometrie.html#le-document-de-cadrage",
     "title": "Économétrie",
     "section": "Le document de cadrage",
-    "text": "Le document de cadrage\n\n\n\nRelation fondamentale Une seule formule pour l’économétrie, l’apprentissage automatique et le deep learning.\n\n\ndocument\n\n\n\nÉtape précédenteLangagesÉtape suivanteIA et Big Data"
+    "text": "Le document de cadrage\n\nSupportGenreFormats\n\n\nRelation fondamentale Une seule formule pour l’économétrie, l’apprentissage automatique et le deep learning.\n\n\nDocument\n\n\ndocument\n\n\n\n←Bloc précédentLangagesBloc suivantIA et Big Data→",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "3 · Économétrie"
+    ]
   },
   {
     "objectID": "langages.html",
     "href": "langages.html",
     "title": "Langages",
     "section": "",
-    "text": "Polycopié du cours de SQL Les quatre chapitres, les exercices et leurs corrigés.\n\n\npolycopié\n\n\n\n\nTP : un tableau de bord des importations Du fichier brut au fichier Parquet partitionné, en une suite de requêtes ; énoncé et corrigé.\n\n\nTP\n\n\n\n\nChapitre 1 — Interroger une table\n\n\nclair sombre animé\n\n\n\n\nChapitre 2 — Résumer : agrégats et groupes\n\n\nclair sombre animé\n\n\n\n\nChapitre 3 — Relier : jointures et schéma en étoile\n\n\nclair sombre animé\n\n\n\n\nChapitre 4 — Fenêtres et gros fichiers\n\n\nclair sombre animé"
+    "text": "SupportGenreFormats\n\n\nPolycopié du cours de SQL Les quatre chapitres, les exercices et leurs corrigés.\n\n\nPolycopié\n\n\npolycopié\n\n\n\n\nTP : un tableau de bord des importations Du fichier brut au fichier Parquet partitionné, en une suite de requêtes ; énoncé et corrigé.\n\n\nTP\n\n\nTP\n\n\n\n\nChapitre 1 — Interroger une table\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 2 — Résumer : agrégats et groupes\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 3 — Relier : jointures et schéma en étoile\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 4 — Fenêtres et gros fichiers\n\n\nBeamer\n\n\nclair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "langages.html#sql-avec-duckdb",
     "href": "langages.html#sql-avec-duckdb",
     "title": "Langages",
     "section": "",
-    "text": "Polycopié du cours de SQL Les quatre chapitres, les exercices et leurs corrigés.\n\n\npolycopié\n\n\n\n\nTP : un tableau de bord des importations Du fichier brut au fichier Parquet partitionné, en une suite de requêtes ; énoncé et corrigé.\n\n\nTP\n\n\n\n\nChapitre 1 — Interroger une table\n\n\nclair sombre animé\n\n\n\n\nChapitre 2 — Résumer : agrégats et groupes\n\n\nclair sombre animé\n\n\n\n\nChapitre 3 — Relier : jointures et schéma en étoile\n\n\nclair sombre animé\n\n\n\n\nChapitre 4 — Fenêtres et gros fichiers\n\n\nclair sombre animé"
+    "text": "SupportGenreFormats\n\n\nPolycopié du cours de SQL Les quatre chapitres, les exercices et leurs corrigés.\n\n\nPolycopié\n\n\npolycopié\n\n\n\n\nTP : un tableau de bord des importations Du fichier brut au fichier Parquet partitionné, en une suite de requêtes ; énoncé et corrigé.\n\n\nTP\n\n\nTP\n\n\n\n\nChapitre 1 — Interroger une table\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 2 — Résumer : agrégats et groupes\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 3 — Relier : jointures et schéma en étoile\n\n\nBeamer\n\n\nclair sombre animé\n\n\n\n\nChapitre 4 — Fenêtres et gros fichiers\n\n\nBeamer\n\n\nclair sombre animé",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "langages.html#python",
     "href": "langages.html#python",
     "title": "Langages",
     "section": "Python",
-    "text": "Python\n\n\n\nPython à partir de zéro : TP de 2 heures Installation, premiers pas, bibliothèques.\n\n\nclair sombre\n\n\n\n\nPolycopié du cours de Python Les huit chapitres, les exercices et leurs corrigés.\n\n\npolycopié\n\n\n\n\nChapitre 1 — Installer Python et choisir un IDE\n\n\nclair sombre\n\n\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\n\n\nclair sombre\n\n\n\n\nChapitre 3 — Listes, dictionnaires, boucles et fonctions\n\n\nclair sombre\n\n\n\n\nChapitre 4 — NumPy : vecteurs et matrices\n\n\nclair sombre\n\n\n\n\nChapitre 5 — pandas : tableaux et séries temporelles\n\n\nclair sombre\n\n\n\n\nChapitre 6 — matplotlib : tracer et enregistrer\n\n\nclair sombre\n\n\n\n\nChapitre 7 — statsmodels : la régression et l’AR(1)\n\n\nclair sombre\n\n\n\n\nChapitre 8 — Vers le deep learning : scikit-learn et PyTorch\n\n\nclair sombre"
+    "text": "Python\n\nSupportGenreFormats\n\n\nPython à partir de zéro : TP de 2 heures Installation, premiers pas, bibliothèques.\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nPolycopié du cours de Python Les huit chapitres, les exercices et leurs corrigés.\n\n\nPolycopié\n\n\npolycopié\n\n\n\n\nChapitre 1 — Installer Python et choisir un IDE\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 3 — Listes, dictionnaires, boucles et fonctions\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 4 — NumPy : vecteurs et matrices\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 5 — pandas : tableaux et séries temporelles\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 6 — matplotlib : tracer et enregistrer\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 7 — statsmodels : la régression et l’AR(1)\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 8 — Vers le deep learning : scikit-learn et PyTorch\n\n\nBeamer\n\n\nclair sombre",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   },
   {
     "objectID": "langages.html#r",
     "href": "langages.html#r",
     "title": "Langages",
     "section": "R",
-    "text": "R\n\n\n\nPolycopié du cours de R Les huit chapitres, les exercices et leurs corrigés.\n\n\npolycopié\n\n\n\n\nChapitre 1 — Installer R et choisir un IDE\n\n\nclair sombre\n\n\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\n\n\nclair sombre\n\n\n\n\nChapitre 3 — Vecteurs, listes, boucles et fonctions\n\n\nclair sombre\n\n\n\n\nChapitre 4 — Le calcul matriciel : vecteurs et matrices\n\n\nclair sombre\n\n\n\n\nChapitre 5 — data.frame : tableaux et séries temporelles\n\n\nclair sombre\n\n\n\n\nChapitre 6 — Les graphiques : tracer et enregistrer\n\n\nclair sombre\n\n\n\n\nChapitre 7 — lm et arima : la régression et l’AR(1)\n\n\nclair sombre\n\n\n\n\nChapitre 8 — Vers l’apprentissage automatique et le deep learning\n\n\nclair sombre\n\n\n\nÉtape précédenteEnvironnementÉtape suivanteÉconométrie"
+    "text": "R\n\nSupportGenreFormats\n\n\nPolycopié du cours de R Les huit chapitres, les exercices et leurs corrigés.\n\n\nPolycopié\n\n\npolycopié\n\n\n\n\nChapitre 1 — Installer R et choisir un IDE\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 2 — Premiers pas : calculer, nommer, afficher\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 3 — Vecteurs, listes, boucles et fonctions\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 4 — Le calcul matriciel : vecteurs et matrices\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 5 — data.frame : tableaux et séries temporelles\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 6 — Les graphiques : tracer et enregistrer\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 7 — lm et arima : la régression et l’AR(1)\n\n\nBeamer\n\n\nclair sombre\n\n\n\n\nChapitre 8 — Vers l’apprentissage automatique et le deep learning\n\n\nBeamer\n\n\nclair sombre\n\n\n\n←Bloc précédentEnvironnementBloc suivantÉconométrie→",
+    "crumbs": [
+      "Programme",
+      "Les blocs",
+      "2 · Langages"
+    ]
   }
 ]

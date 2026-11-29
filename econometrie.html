@@ -8,7 +8,7 @@
 
 <meta name="description" content="L’économétrie du Big Data, en quatre séances de 90 minutes, exécutées en R et en Python : la régression quand les données ne tiennent pas en mémoire, puis trois séances qui prolongent le chapitre 5 du manuel (choisir les contrôles, mesurer un effet avec l’apprentissage, évaluer une politique).">
 
-<title>Économétrie – M2 EQS</title>
+<title>Économétrie – M2 EQS · IA et Big Data</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -34,21 +34,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./monogramme-petit.svg" rel="icon" type="image/svg+xml">
+<link href="./logo.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-5d93287393493c45a1b902bfa209656b.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-f9a92ffa386a09aba9bdfc94ed31d954.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-5d93287393493c45a1b902bfa209656b.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-05986b6aaf929e93862d58fec13944c8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-90cd858cfdb3d1236688219bd0e55b7a.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-05986b6aaf929e93862d58fec13944c8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4c559ecbae24910f16cc895a5ca5ad91.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-29b20f2e7f38eef4b564a5fffe4ac372.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-4c559ecbae24910f16cc895a5ca5ad91.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-983a138a08105f1f6dc1dec0c1d23b57.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f0036790c03c955285bc3b1f65021a4c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-983a138a08105f1f6dc1dec0c1d23b57.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -61,7 +61,6 @@ ul.task-list li input[type="checkbox"] {
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "Pas de résultats",
     "search-matching-documents-text": "documents trouvés",
@@ -77,19 +76,20 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="theme-color" content="#0B1F4B">
+<meta name="theme-color" content="#05303A">
 <meta name="author" content="Hicham Kebieche">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="polices/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Économétrie – M2 EQS">
+<meta property="og:title" content="Économétrie – M2 EQS · IA et Big Data">
 <meta property="og:description" content="L’économétrie du Big Data, en quatre séances de 90 minutes, exécutées en R et en Python : la régression quand les données ne tiennent pas en mémoire, puis trois séances qui prolongent le chapitre 5 du manuel (choisir les contrôles, mesurer un effet avec l’apprentissage, évaluer une politique).">
 <meta property="og:image" content="https://kebhic.github.io/m2-eqs/partage.png">
-<meta property="og:site_name" content="M2 EQS">
+<meta property="og:site_name" content="M2 EQS · IA et Big Data">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta name="twitter:title" content="Économétrie – M2 EQS">
+<meta name="twitter:title" content="Économétrie – M2 EQS · IA et Big Data">
 <meta name="twitter:description" content="L’économétrie du Big Data, en quatre séances de 90 minutes, exécutées en R et en Python : la régression quand les données ne tiennent pas en mémoire, puis trois séances qui prolongent le chapitre 5 du manuel (choisir les contrôles, mesurer un effet avec l’apprentissage, évaluer une politique).">
 <meta name="twitter:image" content="https://kebhic.github.io/m2-eqs/partage.png">
 <meta name="twitter:image-height" content="630">
@@ -97,7 +97,7 @@ ul.task-list li input[type="checkbox"] {
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar docked nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -267,11 +267,11 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./monogramme-petit.svg" alt="Accueil du site" class="navbar-logo light-content">
-    <img src="./monogramme-petit.svg" alt="Accueil du site" class="navbar-logo dark-content">
+    <img src="./logo.svg" alt="Accueil du site" class="navbar-logo light-content">
+    <img src="./logo.svg" alt="Accueil du site" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">M2 EQS</span>
+    <span class="navbar-title">M2 EQS · IA et Big Data</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Recherche"></div>
@@ -279,40 +279,19 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./programme.html"> 
+    <a class="nav-link active" href="./programme.html" aria-current="page"> <i class="bi bi-grid-3x3-gap" role="img">
+</i> 
 <span class="menu-text">Programme</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./environnement.html"> 
-<span class="menu-text">Environnement</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./langages.html"> 
-<span class="menu-text">Langages</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./econometrie.html" aria-current="page"> 
-<span class="menu-text">Économétrie</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./big_data.html"> 
-<span class="menu-text">IA et Big Data</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./memoires.html"> 
-<span class="menu-text">Mémoires</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./pdf/03_big_data/manuel/_book/manuel_v06.pdf"> <i class="bi bi-book" role="img">
+    <a class="nav-link" href="./pdf/03_big_data/manuel/_book/manuel_v06.pdf"> <i class="bi bi-journal-text" role="img">
 </i> 
 <span class="menu-text">Manuel</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person" role="img">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person-badge" role="img">
 </i> 
 <span class="menu-text">L’enseignant</span></a>
   </li>  
@@ -323,13 +302,23 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./environnement.html">Les blocs</a></li><li class="breadcrumb-item"><a href="./econometrie.html">3 · Économétrie</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body">
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./environnement.html">Les blocs</a></li><li class="breadcrumb-item"><a href="./econometrie.html">3 · Économétrie</a></li></ol></nav>
       <h1 class="title">Économétrie</h1>
-            <p class="subtitle lead">Étape 3 sur 5 du semestre</p>
+            <p class="subtitle lead">SELECT * FROM econometrie; -- bloc 3 sur 5, 5 supports</p>
                   <div>
         <div class="description">
           L’économétrie du Big Data, en quatre séances de 90 minutes, exécutées en R et en Python : la régression quand les données ne tiennent pas en mémoire, puis trois séances qui prolongent le chapitre 5 du manuel (choisir les contrôles, mesurer un effet avec l’apprentissage, évaluer une politique).
@@ -349,6 +338,89 @@ ul.task-list li input[type="checkbox"] {
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Accueil</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./programme.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Programme du semestre</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Les blocs</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./environnement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Environnement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./langages.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Langages</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./econometrie.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">3 · Économétrie</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./big_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · IA et Big Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./memoires.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Mémoires</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Ressources</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pdf/03_big_data/manuel/_book/manuel_v06.pdf" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Manuel (PDF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enseignant.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">L’enseignant</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
@@ -371,54 +443,71 @@ ul.task-list li input[type="checkbox"] {
 <!-- Page écrite par outils/site.py : ne pas la modifier. -->
 <section id="les-séances" class="level2">
 <h2 class="anchored" data-anchor-id="les-séances">Les séances</h2>
-<div class="supports">
-<div class="support">
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne">
 <div class="support-texte">
 <p><span class="support-titre">Séance 1 — Régression sur données massives</span> <span class="support-desc"><code>X'X</code> par morceaux, descente de gradient par lots, le même résultat que <code>lm()</code>.</span></p>
 </div>
-<div class="support-liens">
-<p><a href="pdf/02_econometrie/regression_massive/regression_massive_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/regression_massive/regression_massive_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_regression_massive/regression_massive.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+<div class="support-genre">
+<p><span class="genre genre-beamer">Beamer</span></p>
+</div>
+<div class="formats">
+<p><a href="pdf/02_econometrie/regression_massive/regression_massive_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/regression_massive/regression_massive_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_regression_massive/regression_massive.html" class="puce puce-anime"><i class="bi bi-play-fill" aria-hidden="true"></i>animé</a></p>
 </div>
 </div>
-<div class="support">
+<div class="ligne">
 <div class="support-texte">
 <p><span class="support-titre">Séance 2 — Sélectionner les contrôles</span> <span class="support-desc">Le LASSO, le seuillage doux, la double sélection.</span></p>
 </div>
-<div class="support-liens">
-<p><a href="pdf/02_econometrie/selection_lasso/selection_lasso_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/selection_lasso/selection_lasso_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_selection_lasso/selection_lasso.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+<div class="support-genre">
+<p><span class="genre genre-beamer">Beamer</span></p>
+</div>
+<div class="formats">
+<p><a href="pdf/02_econometrie/selection_lasso/selection_lasso_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/selection_lasso/selection_lasso_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_selection_lasso/selection_lasso.html" class="puce puce-anime"><i class="bi bi-play-fill" aria-hidden="true"></i>animé</a></p>
 </div>
 </div>
-<div class="support">
+<div class="ligne">
 <div class="support-texte">
 <p><span class="support-titre">Séance 3 — Effets causaux avec l’apprentissage automatique</span> <span class="support-desc">Biais de sélection, double apprentissage, effets différents selon les unités.</span></p>
 </div>
-<div class="support-liens">
-<p><a href="pdf/02_econometrie/double_apprentissage/double_apprentissage_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/double_apprentissage/double_apprentissage_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_double_apprentissage/double_apprentissage.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+<div class="support-genre">
+<p><span class="genre genre-beamer">Beamer</span></p>
+</div>
+<div class="formats">
+<p><a href="pdf/02_econometrie/double_apprentissage/double_apprentissage_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/double_apprentissage/double_apprentissage_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_double_apprentissage/double_apprentissage.html" class="puce puce-anime"><i class="bi bi-play-fill" aria-hidden="true"></i>animé</a></p>
 </div>
 </div>
-<div class="support">
+<div class="ligne">
 <div class="support-texte">
 <p><span class="support-titre">Séance 4 — Évaluer une politique : la double différence</span> <span class="support-desc">Panel de wilayas, tendances parallèles, LaLonde.</span></p>
 </div>
-<div class="support-liens">
-<p><a href="pdf/02_econometrie/double_difference/double_difference_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/double_difference/double_difference_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_double_difference/double_difference.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+<div class="support-genre">
+<p><span class="genre genre-beamer">Beamer</span></p>
+</div>
+<div class="formats">
+<p><a href="pdf/02_econometrie/double_difference/double_difference_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_econometrie/double_difference/double_difference_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/eco_double_difference/double_difference.html" class="puce puce-anime"><i class="bi bi-play-fill" aria-hidden="true"></i>animé</a></p>
 </div>
 </div>
 </div>
 </section>
 <section id="le-document-de-cadrage" class="level2">
 <h2 class="anchored" data-anchor-id="le-document-de-cadrage">Le document de cadrage</h2>
-<div class="supports">
-<div class="support">
+<div class="catalogue">
+<div class="entete" aria-hidden="true"><span>Support</span><span>Genre</span><span>Formats</span></div>
+<div class="ligne">
 <div class="support-texte">
 <p><span class="support-titre">Relation fondamentale</span> <span class="support-desc">Une seule formule pour l’économétrie, l’apprentissage automatique et le deep learning.</span></p>
 </div>
-<div class="support-liens">
+<div class="support-genre">
+<p><span class="genre genre-doc">Document</span></p>
+</div>
+<div class="formats">
 <p><a href="pdf/02_econometrie/relation_fondamentale/relation_fondamentale.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>document</a></p>
 </div>
 </div>
 </div>
-<nav class="suite" aria-label="Étapes du semestre"><a class="precedent" href="langages.html"><small>Étape précédente</small><strong>Langages</strong></a><a class="suivant" href="big_data.html"><small>Étape suivante</small><strong>IA et Big Data</strong></a></nav>
+<nav class="suite" aria-label="Blocs du semestre"><a class="precedent" href="langages.html"><span class="fleche">←</span><span><small>Bloc précédent</small><strong>Langages</strong></span></a><a class="suivant" href="big_data.html"><span><small>Bloc suivant</small><strong>IA et Big Data</strong></span><span class="fleche">→</span></a></nav>
 
 
 </section>
@@ -846,16 +935,24 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><a class="signature" href="enseignant.html"><img src="monogramme-petit.svg" alt="" width="34" height="34"><span><strong>Hicham Kebieche</strong><br>Université Abderrahmane Mira de Béjaïa, FSECSG</span></a></p>
+<p><span class="pied-gauche">M2 EQS · Intelligence artificielle et Big Data<br>Année universitaire 2026-2027</span></p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p><span class="pied-droit">Master 2 EQS<br>Année universitaire 2026-2027</span></p>
+<p><a class="signature" href="enseignant.html"><img src="monogramme-petit.svg" alt="" width="34" height="34"><span><strong>Hicham Kebieche</strong><br>Université Abderrahmane Mira de Béjaïa, FSECSG</span></a></p>
 </div>
   </div>
 </footer>
+<script>
+// Schéma en étoile et carte du semestre : chaque table, chaque case mène à sa page (souris ou clavier).
+document.querySelectorAll('.lien-svg').forEach(function (g) {
+  function aller() { window.location.href = g.getAttribute('data-href'); }
+  g.addEventListener('click', aller);
+  g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); aller(); } });
+});
+</script>
 
 
 
